@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Brick Breaker",
+  "version": "1.0.0",
+  "description": "Destroy any website with a bouncing ball! Click the icon to unleash chaos.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Brick Breaker — Destroy this page!"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
